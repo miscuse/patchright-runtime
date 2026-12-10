@@ -1,0 +1,10 @@
+.git
+.github
+.aws
+.direnv
+.venv
+venv
+.envrc
+.env
+.env.*
+!.env.example
